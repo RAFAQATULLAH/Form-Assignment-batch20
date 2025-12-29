@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Assignment</title>
+</head>
+<body>
+    <div class="main">
+        <h1>Student Registration Form</h1>
+        <div class="form">
+            <table>
+            <form action="#">
+                <tr>
+                    <td><label for="roll">Roll Number :</label></td>
+                    <td><input type="text" id="roll"></td>
+                </tr>
+                <tr>
+                    <td><label for="name">Student Name :</label></td>
+                    <td><input type="text" id="name" placeholder="First Name">
+                    <label for="last">- </label><input type="text" placeholder="Last Name" id="last"></td>
+                </tr>
+                <tr>
+                    <td><label for="father">Father Name :</label> </td>
+                    <td><input type="text" id="father"></td>
+                </tr>
+                <tr>
+                    <td><label for="birth">Date of birth :</label></td>
+                    <td> <input type="date" name="birth" id="birth"></td>
+                </tr>
+                <tr>
+                    <td><label for="Num">Mobile Number :</label></td>
+                    <td>
+                        <select name="Num" id="Num">
+                        <option value="pak">+92</option>
+                        <option value="ind">+91</option>
+                        <option value="afg">+90</option>
+                        <option value="china">+89</option>
+                    </select>
+                    <label for="num">- </label>
+                    <input type="number">
+                </td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email Id : </label></td>
+                    <td><input type="email" name="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td><label for="pass">Password</label></td>
+                    <td><input type="password" name="pass" id="pass"></td>
+                </tr>
+                <tr>
+                    <td><label for="gander">Gander</label></td>
+                    <td><label for="male">Male</label><input type="radio" name="gander" id="male">
+                    <label for="Female">Female</label><input type="radio" name="gander" id="Female">
+                    <label for="other"></label>Other<input type="radio" name="gander" id="other">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="depart">Department</label></td>
+                    <td>
+                        <label for="Cse">Cse</label>
+                        <input type="checkbox" name="depart" id="depart">
+                        <label for="IT">IT</label>
+                        <input type="checkbox" name="depart" id="depart">
+                        <label for="ECE">ECE</label>
+                        <input type="checkbox" name="depart" id="depart">
+                        <label for="Civil">Civil</label>
+                        <input type="checkbox" name="depart" id="depart">
+                        <label for="Mech">Mech</label>
+                        <input type="checkbox" name="depart" id="depart">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Course</td>
+                    <td>
+                        <select name="Course" id="Course">
+                            <option value="select" selected>------Select Current Courses------</option>
+                            <option value="web">Web Development</option>
+                            <option value="nurse">Nursing</option>
+                            <option value="Menager">Menager</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="photo">Student photo :</label></td>
+                    <td>
+                        <input type="file" name="photo" id="photo">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="city">City :</label></td>
+                    <td><input type="text" name="city" id="city"></td>
+                </tr>
+                <tr>
+                    <td><label for="adress">Adress :</label></td>
+                    <td>
+                        <input type="text" name="adress" id="adress">
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="submit" value="Register"></td>
+                </tr>
+            </form>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
